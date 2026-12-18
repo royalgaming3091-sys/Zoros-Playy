@@ -1,1 +1,1 @@
-# Zoros-Playy
+# Zoros-Play
